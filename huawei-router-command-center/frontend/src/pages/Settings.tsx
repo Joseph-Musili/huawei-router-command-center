@@ -1,0 +1,2 @@
+import {Alert,Card,CardContent,FormControlLabel,Switch,Typography} from '@mui/material';
+export default function Settings(){return <><Typography variant="h4" gutterBottom>Settings</Typography><Card><CardContent><FormControlLabel control={<Switch defaultChecked/>} label="Automatic dashboard refresh"/><FormControlLabel control={<Switch/>} label="Dark theme (UI extension point)"/><Alert severity="info" sx={{mt:2}}>Production notification channels, MFA, retention controls and advanced router settings are documented extension points.</Alert></CardContent></Card></>}
